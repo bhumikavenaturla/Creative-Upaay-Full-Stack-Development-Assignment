@@ -1,0 +1,1 @@
+This zip contains source code for the assignment. Run npm install then npm start.

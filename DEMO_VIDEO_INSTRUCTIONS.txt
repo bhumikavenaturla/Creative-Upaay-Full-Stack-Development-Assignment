@@ -1,0 +1,1 @@
+Record a short 30-90s demo showing: add task, move task between columns, apply filter, refresh page to show persistence. Save as DEMO_VIDEO.mp4 and include here before zipping for submission.
